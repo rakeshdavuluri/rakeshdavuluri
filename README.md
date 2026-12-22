@@ -102,4 +102,21 @@ Suricata → FastAPI → MISP → SOC Dashboard
 
 ---
 
+
+## 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rakeshdavuluri&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rakeshdavuluri&layout=compact&theme=tokyonight)
+
+## 🔥 Contribution Streak
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=rakeshdavuluri&theme=tokyonight)
+
+---
+
+### 💬 Let's Connect and Build Something Great!
+
+
+
 ⭐ Thanks for visiting my profile!
