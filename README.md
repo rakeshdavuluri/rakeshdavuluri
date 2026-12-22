@@ -39,6 +39,35 @@ An ongoing agritech project focused on farm location mapping, satellite imagery 
 
 [Explore My Repositories](https://github.com/rakeshdavuluri?tab=repositories)
 
+
+### 3. Enterprise SOC Dashboard 🛡️
+
+A Security Operations Center (SOC) dashboard designed to monitor network security alerts, integrate threat intelligence, and manage security incidents.
+
+**Key Features:**
+- Real-time Suricata IDS/IPS alert monitoring.
+- MISP threat intelligence integration.
+- IP address analysis and IOC enrichment.
+- Security event timeline.
+- Incident creation, assignment and status management.
+- Analyst authentication and incident workflow.
+
+**Technologies:**
+- Python
+- FastAPI
+- Suricata
+- MISP
+- PostgreSQL
+- HTML, CSS and JavaScript
+
+**Architecture:**
+
+Suricata → FastAPI → MISP → SOC Dashboard
+
+[Explore My GitHub Repositories](https://github.com/rakeshdavuluri?tab=repositories)
+
+
+
 ## 🎯 Current Goals
 
 - Build useful real-world software projects.
