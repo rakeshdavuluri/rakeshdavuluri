@@ -1,16 +1,56 @@
-## Hi there 👋
 
-<!--
-**rakeshdavuluri/rakeshdavuluri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Rakesh 👋
 
-Here are some ideas to get you started:
+### Student Developer | Software Development | Agritech | Cybersecurity
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Welcome to my GitHub profile!
+
+I'm a student developer passionate about building practical technology solutions, exploring software development, and solving real-world problems through innovation.
+
+## 🚀 About Me
+
+- 💻 Interested in Software Development and Application Development.
+- 🌱 Exploring Artificial Intelligence and Agritech.
+- 🛡️ Interested in Cybersecurity and Digital Forensics.
+- 🛰️ Working on geospatial and smart agriculture solutions.
+- 🤝 Interested in hackathons, collaboration and continuous learning.
+
+## 🛠️ Technologies & Tools
+
+- **Programming:** Java, Python, JavaScript
+- **Frontend:** React, HTML, CSS
+- **Database:** SQLite
+- **Tools:** Git, GitHub, VS Code, Maven
+- **Geospatial:** Leaflet, Sentinel-2
+
+## 📂 Featured Projects
+
+### 1. College ID Validation System
+A Java-based college ID validation application using Java Swing and SQLite.
+
+**Technologies:** Java, Swing, SQLite, Maven
+
+[View Project](https://github.com/rakeshdavuluri/College-ID-Validation-System)
+
+### 2. Agri-Geo-AI
+An ongoing agritech project focused on farm location mapping, satellite imagery and crop health analysis.
+
+**Technologies:** React, Leaflet, Geospatial Technologies, Sentinel-2
+
+[Explore My Repositories](https://github.com/rakeshdavuluri?tab=repositories)
+
+## 🎯 Current Goals
+
+- Build useful real-world software projects.
+- Improve my programming and problem-solving skills.
+- Explore AI and geospatial technologies.
+- Participate in development and agritech hackathons.
+- Contribute to open-source projects.
+
+## 🤝 Connect With Me
+
+- GitHub: [@rakeshdavuluri](https://github.com/rakeshdavuluri)
+
+---
+
+⭐ Thanks for visiting my profile!
