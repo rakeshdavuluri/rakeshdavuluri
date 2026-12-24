@@ -1,4 +1,12 @@
 
+<p align="center">
+  <img
+    src="github-banner.png"
+    width="100%"
+    alt="Rakesh Davulluri - Student Developer"
+  />
+</p>
+
 # Hi there, I'm Rakesh 👋
 
 ### Student Developer | Software Development | Agritech | Cybersecurity
